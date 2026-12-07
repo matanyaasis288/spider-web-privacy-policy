@@ -1,6 +1,6 @@
 # Spider Web – Draw to Protect: Privacy Policy
 
-Last updated: December 5, 2026
+Last updated: December 7, 2026
 
 Spider Web – Draw to Protect ("the game") is a puzzle game for Android phones and tablets and for iPhone and iPad, made by Matanya Asis, trading as As Is ("we", "us"). We are responsible for the information described here. Contact: matanya.asis288@gmail.com.
 
@@ -32,9 +32,15 @@ To show ads, limit how often you see them, measure them and prevent fraud, Googl
 
 ## Anonymous totals
 
-To see how the game is played and where it needs work, the game adds one to a daily total on our server (Supabase, Inc., our hosting service, in Frankfurt, Germany) when something happens: the game opened; a device's first play of the day (with whether it is its first day with the game, the day after, or about how many days later); a level started, won (for the first time, with three stars), or lost; the hint asked for or bought with drops; a level skipped; a full-screen or rewarded ad shown, or one that wasn't ready (with which kind); three times the drops taken; the shop opened, free drops watched, a silk colour bought (which one); "Remove ads" tapped or bought; a drop pack tapped or bought (which one).
+To see how the game is played and where it needs work, the game adds one to a daily total on our server (Supabase, Inc., our hosting service, in Frankfurt, Germany) when something happens: the game opened; a device's first play of the day (with whether it is its first day with the game, the day after, or about how many days later); a level started, won (for the first time, with three stars), or lost; the hint asked for or bought with drops; a level skipped; a full-screen or rewarded ad shown, or one that wasn't ready (with which kind); three times the drops taken; the shop opened, free drops watched, a silk colour bought (which one); "Remove ads" tapped or bought; a drop pack tapped or bought (which one); the win card's AI line reported (the level only, never the line's words).
 
 All that is kept is the day, what happened, the level number or item where there is one, whether it was Android or iPhone/iPad, the game's version and the running total. No ID, name, device details or anything else goes with it, so a total looks the same whoever added to it and can't be linked to you or to anyone else. Your device's IP address is seen by the server to make the connection, as with any internet service; we don't store it with the totals or use it. We use the totals only to improve the game.
+
+## The line on the win card (on-device AI)
+
+On phones that have one, the win card can show a short, playful line about your web written by the device's own language model: Gemini Nano on Android, Apple's on-device model on iPhone and iPad. The model is told only about the web's shape, the level and the stars. It runs entirely on your device: nothing you do in the game and nothing the model writes is sent to us, to Google or to Apple by the game, and the game never downloads a model. Phones without a model show a line written by us instead, or none.
+
+If a line from the model seems wrong or unkind, tap "Report this AI line" under it. The line disappears at once, and the game adds one to an anonymous total of reported lines (the level number only, as described above). The line itself is never sent anywhere.
 
 ## Purchases
 
